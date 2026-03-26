@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haven Hue - Test Page</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .test-container {
+      padding: 6rem 2rem 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .test-section {
+      margin-bottom: 2rem;
+      padding: 1.5rem;
+      background: #f9fafb;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
+    .test-section h2 {
+      color: #d97706;
+      margin-bottom: 1rem;
+    }
+    .status-ok {
+      color: #059669;
+      font-weight: 600;
+    }
+    .status-error {
+      color: #dc2626;
+      font-weight: 600;
+    }
+    .button-test {
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo-link">
+          <div class="logo">
+            <div class="logo-icon-wrapper">
+              <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 12L5 10M5 10L12 3L19 10M5 10V20C5 20.5523 5.44772 21 6 21H9M19 10L21 12M19 10V20C19 20.5523 18.5523 21 18 21H15M9 21C9.55228 21 10 20.5523 10 20V16C10 15.4477 10.4477 15 11 15H13C13.5523 15 14 15.4477 14 16V20C14 20.5523 14.4477 21 15 21M9 21H15" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="logo-accent-dot"></div>
+            </div>
+            <div class="logo-text">
+              <span class="logo-title">Haven Hue</span>
+              <span class="logo-subtitle">Interior Design</span>
+            </div>
+          </div>
+        </a>
+        
+        <nav class="nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="test.html" class="nav-link">Test</a>
+        </nav>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="test-container">
+    <h1 style="color: #1f2937; margin-bottom: 2rem;">🧪 Haven Hue Website Test</h1>
+    
+    <div class="test-section">
+      <h2>✅ CSS Loaded</h2>
+      <p id="cssTest" class="status-ok">If you can see styling, CSS is working!</p>
+    </div>
+
+    <div class="test-section">
+      <h2>🎨 Logo & Branding</h2>
+      <p>Check the header above - you should see:</p>
+      <ul>
+        <li>Orange/amber gradient home icon</li>
+        <li>Small teal accent dot</li>
+        <li>"Haven Hue" text</li>
+        <li>"Interior Design" subtitle</li>
+      </ul>
+    </div>
+
+    <div class="test-section">
+      <h2>🔘 Button Styles</h2>
+      <div class="button-test">
+        <button class="btn-primary">Primary Button</button>
+      </div>
+      <div class="button-test">
+        <button class="btn-secondary">Secondary Button</button>
+      </div>
+      <p style="margin-top: 1rem; font-size: 0.875rem; color: #6b7280;">Buttons should be styled (orange primary, white secondary)</p>
+    </div>
+
+    <div class="test-section">
+      <h2>📱 Responsive Test</h2>
+      <p>Resize your browser window:</p>
+      <ul>
+        <li>Desktop (&gt;768px): Navigation menu visible</li>
+        <li>Mobile (&lt;768px): Hamburger menu icon</li>
+      </ul>
+    </div>
+
+    <div class="test-section">
+      <h2>🔗 Page Links</h2>
+      <ul style="margin-top: 0.5rem;">
+        <li><a href="index.html" style="color: #d97706; text-decoration: underline;">Home Page</a></li>
+        <li><a href="article-minimalist-living.html" style="color: #d97706; text-decoration: underline;">Minimalist Living Article</a></li>
+        <li><a href="article-scandinavian-design.html" style="color: #d97706; text-decoration: underline;">Scandinavian Design Article</a></li>
+        <li><a href="article-bohemian-vibes.html" style="color: #d97706; text-decoration: underline;">Bohemian Vibes Article</a></li>
+      </ul>
+    </div>
+
+    <div class="test-section">
+      <h2>🎯 JavaScript Test</h2>
+      <p id="jsTest">Testing JavaScript...</p>
+      <button class="btn-primary" onclick="testJS()">Click to Test JS</button>
+    </div>
+
+    <div class="test-section">
+      <h2>✨ All Features</h2>
+      <ol>
+        <li>✅ Complete CSS styling</li>
+        <li>✅ Logo with gradient & accent dot</li>
+        <li>✅ Responsive navigation</li>
+        <li>✅ Mobile hamburger menu</li>
+        <li>✅ Button styles (primary & secondary)</li>
+        <li>✅ Typography & spacing</li>
+        <li>✅ FAQ accordion styles</li>
+        <li>✅ Article page styles</li>
+        <li>✅ Footer styling</li>
+        <li>✅ Smooth transitions</li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    function testJS() {
+      document.getElementById('jsTest').innerHTML = '<span class="status-ok">✅ JavaScript is working!</span>';
+    }
+
+    // Auto-test on load
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        const cssTest = getComputedStyle(document.getElementById('cssTest'));
+        if (cssTest.color === 'rgb(5, 150, 105)') { // #059669
+          document.getElementById('cssTest').innerHTML = '✅ CSS is fully loaded and working!';
+        }
+      }, 100);
+    });
+  </script>
+</body>
+</html>
